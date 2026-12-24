@@ -95,6 +95,13 @@ details.orig{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}de
 .mk{display:inline-block;width:14px;height:10px;border-radius:2px;vertical-align:middle}.mk.q{background:rgba(255,212,0,.7)}.mk.s{background:rgba(70,150,255,.5)}
 .sync .lnk{background:none;border:0;color:var(--acc);text-decoration:underline;padding:6px 4px;min-height:44px;font:inherit;cursor:pointer}
 .sync a.lnk{display:inline-block;padding:6px 4px;min-height:44px;line-height:32px}
+/* 접는 카드: 표시(▸)를 카드 안쪽에 두고 글자와 세로로 맞춤 */
+details.card>summary{list-style:none;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding-left:20px;position:relative;margin:0}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary::before{content:'';position:absolute;left:2px;top:.55em;border:5px solid transparent;border-left:7px solid currentColor;border-right:0;transition:transform .15s}
+details.card[open]>summary::before{transform:rotate(90deg)}
+details.card>summary>.sub{flex:1 1 220px}
+details.card:not([open]){gap:0;padding-top:15px;padding-bottom:15px}
 </style>
 </head>
 <body>
